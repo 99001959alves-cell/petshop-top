@@ -1,0 +1,6 @@
+{
+  "name": "Paw & Co. — Pet Shop & Estética Animal em Curitiba",
+  "description": "Site institucional demonstrativo para pet shop em Curitiba, Paraná, com foco em cuidado animal, serviços de banho e tosa e conversão via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

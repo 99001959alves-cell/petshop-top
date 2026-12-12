@@ -1,0 +1,2518 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paw &amp; Co. | Pet Shop &amp; Cuidados em Curitiba, PR</title>
+    <meta
+      name="description"
+      content="Site institucional demonstrativo para pet shop em Curitiba, Paraná. Banho e tosa, higiene, alimentação selecionada e atendimento personalizado via WhatsApp."
+    />
+    <meta property="og:title" content="Paw &amp; Co. | Pet Shop &amp; Cuidados em Curitiba, PR" />
+    <meta
+      property="og:description"
+      content="Tudo o que seu melhor amigo precisa em um só lugar. Atendimento dedicado em Curitiba para cuidar de quem faz parte da sua família."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#183529" />
+
+    <!-- Tipografia editorial e contemporânea: Fraunces + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ==========================================================================
+         CONFIGURAÇÃO VISUAL — PALETA, TIPOGRAFIA E ESPAÇAMENTO
+         Edite as variáveis abaixo para ajustar cores, fontes e raios facilmente.
+         ========================================================================== */
+      :root {
+        --color-bg-white: #ffffff;
+        --color-bg-beige: #f6f2ea;
+        --color-bg-beige-soft: #efe9dd;
+        --color-green-deep: #10261d;
+        --color-green-primary: #183529;
+        --color-green-muted: #264d3c;
+        --color-text-main: #18231e;
+        --color-text-muted: #4b5851;
+        --color-text-on-dark: #f7f4ed;
+        --color-text-on-dark-muted: #c8d3cc;
+        --color-accent: #d96f32;
+        --color-accent-hover: #be5b22;
+        --color-accent-soft: rgba(217, 111, 50, 0.12);
+        --color-border: rgba(24, 53, 41, 0.12);
+        --color-border-strong: rgba(24, 53, 41, 0.22);
+        --color-border-dark: rgba(247, 244, 237, 0.14);
+        --color-error: #b42318;
+        --color-success: #166534;
+
+        --font-display: "Fraunces", Georgia, serif;
+        --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+        --container-max: 1200px;
+        --radius-sm: 8px;
+        --radius-md: 14px;
+        --radius-lg: 20px;
+        --shadow-soft: 0 10px 30px rgba(16, 38, 29, 0.06);
+        --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      /* Reset & Base */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      body {
+        margin: 0;
+        font-family: var(--font-sans);
+        font-size: 16px;
+        line-height: 1.65;
+        color: var(--color-text-main);
+        background-color: var(--color-bg-white);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select,
+      textarea {
+        font: inherit;
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 3px;
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+      }
+
+      .container {
+        width: 100%;
+        max-width: var(--container-max);
+        margin-inline: auto;
+        padding-inline: 24px;
+      }
+
+      @media (max-width: 640px) {
+        .container {
+          padding-inline: 20px;
+        }
+      }
+
+      /* Tipografia */
+      .kicker {
+        display: block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--color-green-muted);
+        margin-bottom: 12px;
+        letter-spacing: 0.01em;
+      }
+
+      .kicker--light {
+        color: #f0b189;
+      }
+
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-display);
+        font-weight: 600;
+        line-height: 1.14;
+        letter-spacing: -0.02em;
+        margin: 0;
+        text-wrap: balance;
+      }
+
+      .section-title {
+        font-size: clamp(1.875rem, 3vw, 2.75rem);
+        color: var(--color-green-primary);
+      }
+
+      .section-title--light {
+        color: var(--color-text-on-dark);
+      }
+
+      .section-lead {
+        margin-top: 16px;
+        font-size: 1.0625rem;
+        color: var(--color-text-muted);
+        max-width: 62ch;
+      }
+
+      .section-lead--light {
+        color: var(--color-text-on-dark-muted);
+      }
+
+      .section-pad {
+        padding-block: 88px;
+      }
+
+      section[id] {
+        scroll-margin-top: 84px;
+      }
+
+      @media (max-width: 768px) {
+        .section-pad {
+          padding-block: 60px;
+        }
+      }
+
+      /* Botões */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 46px;
+        padding: 12px 24px;
+        border-radius: var(--radius-sm);
+        font-size: 0.9375rem;
+        font-weight: 600;
+        line-height: 1;
+        white-space: nowrap;
+        flex-shrink: 0;
+        cursor: pointer;
+        border: 1px solid transparent;
+        transition:
+          background-color 180ms var(--ease-out),
+          color 180ms var(--ease-out),
+          border-color 180ms var(--ease-out),
+          transform 180ms var(--ease-out);
+      }
+
+      .btn:active {
+        transform: translateY(1px);
+      }
+
+      .btn-primary {
+        background-color: var(--color-accent);
+        color: #ffffff;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--color-accent-hover);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--color-green-primary);
+        border-color: var(--color-border-strong);
+      }
+
+      .btn-secondary:hover {
+        background-color: var(--color-bg-beige-soft);
+        border-color: var(--color-green-primary);
+      }
+
+      .btn-dark {
+        background-color: var(--color-green-primary);
+        color: #ffffff;
+      }
+
+      .btn-dark:hover {
+        background-color: var(--color-green-deep);
+      }
+
+      .btn-sm {
+        min-height: 40px;
+        padding: 10px 18px;
+        font-size: 0.875rem;
+      }
+
+      .btn-lg {
+        min-height: 54px;
+        padding: 16px 32px;
+        font-size: 1rem;
+      }
+
+      .btn svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+      }
+
+      /* ==========================================================================
+         1. HEADER FIXO (3 zonas limpas: Marca · 5 links · Ação principal)
+         ========================================================================== */
+      .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 100;
+        height: 74px;
+        background-color: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--color-border);
+        transition: box-shadow 200ms var(--ease-out);
+      }
+
+      .site-header.is-scrolled {
+        box-shadow: 0 6px 24px rgba(16, 38, 29, 0.06);
+      }
+
+      .header-inner {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+      }
+
+      .brand-wordmark {
+        font-family: var(--font-display);
+        font-size: 1.45rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--color-green-primary);
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      .header-nav {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+      }
+
+      .header-nav a {
+        position: relative;
+        font-size: 0.9375rem;
+        font-weight: 500;
+        color: var(--color-text-muted);
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding-block: 6px;
+        transition: color 180ms var(--ease-out);
+      }
+
+      .header-nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 2px;
+        height: 1.5px;
+        background-color: var(--color-accent);
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 200ms var(--ease-out);
+      }
+
+      .header-nav a:hover,
+      .header-nav a.is-active {
+        color: var(--color-green-primary);
+      }
+
+      .header-nav a:hover::after,
+      .header-nav a.is-active::after {
+        transform: scaleX(1);
+      }
+
+      .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+      }
+
+      .menu-toggle {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--color-border);
+        background-color: var(--color-bg-white);
+        color: var(--color-green-primary);
+        cursor: pointer;
+      }
+
+      @media (max-width: 960px) {
+        .header-nav {
+          display: none;
+        }
+        .header-cta-desktop {
+          display: none;
+        }
+        .menu-toggle {
+          display: inline-flex;
+        }
+      }
+
+      /* Menu Mobile */
+      .mobile-drawer {
+        position: fixed;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background-color: var(--color-bg-white);
+        border-bottom: 1px solid var(--color-border);
+        padding: 20px;
+        z-index: 95;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        box-shadow: 0 20px 40px rgba(16, 38, 29, 0.12);
+        transform: translateY(-8px);
+        opacity: 0;
+        pointer-events: none;
+        transition:
+          opacity 200ms var(--ease-out),
+          transform 200ms var(--ease-out);
+      }
+
+      .mobile-drawer.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .mobile-drawer a:not(.btn) {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        padding-inline: 8px;
+        font-size: 1rem;
+        font-weight: 500;
+        color: var(--color-green-primary);
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .mobile-drawer .btn {
+        margin-top: 10px;
+        width: 100%;
+      }
+
+      /* ==========================================================================
+         2. HERO SECTION
+         ========================================================================== */
+      .hero {
+        padding-top: 112px;
+        padding-bottom: 56px;
+        background-color: var(--color-bg-beige);
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.15fr);
+        gap: 48px;
+        align-items: stretch;
+      }
+
+      .hero-copy {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-block: 12px;
+      }
+
+      .hero-title {
+        font-size: clamp(2.15rem, 3.6vw, 3.35rem);
+        color: var(--color-green-primary);
+        margin-bottom: 20px;
+        max-width: 18ch;
+      }
+
+      .hero-subtitle {
+        font-size: 1.0625rem;
+        color: var(--color-text-muted);
+        max-width: 52ch;
+        margin: 0 0 32px;
+      }
+
+      .hero-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+      }
+
+      .hero-media {
+        position: relative;
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        background-color: var(--color-green-primary);
+        min-height: 360px;
+        box-shadow: var(--shadow-soft);
+      }
+
+      .hero-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+
+      .hero-strip {
+        margin-top: 48px;
+        padding-top: 28px;
+        border-top: 1px solid var(--color-border);
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .hero-strip-item {
+        font-size: 0.9375rem;
+        color: var(--color-text-muted);
+      }
+
+      .hero-strip-item strong {
+        display: block;
+        font-size: 0.9375rem;
+        font-weight: 600;
+        color: var(--color-green-primary);
+        margin-bottom: 4px;
+      }
+
+      @media (max-width: 960px) {
+        .hero {
+          padding-top: 98px;
+        }
+        .hero-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .hero-title {
+          max-width: none;
+        }
+        .hero-media {
+          aspect-ratio: 16 / 10;
+          min-height: 240px;
+        }
+        .hero-strip {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 20px;
+        }
+      }
+
+      @media (max-width: 520px) {
+        .hero-strip {
+          grid-template-columns: 1fr;
+        }
+        .hero-ctas .btn {
+          width: 100%;
+        }
+      }
+
+      /* Fallback resiliente de imagem */
+      .img-shell {
+        position: relative;
+        overflow: hidden;
+        background: linear-gradient(135deg, #eae2d3 0%, #dcd4c3 100%);
+      }
+
+      .img-shell.is-broken img {
+        opacity: 0;
+      }
+
+      .img-fallback {
+        position: absolute;
+        inset: 0;
+        display: none;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 20px;
+        text-align: center;
+        color: var(--color-green-primary);
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+
+      .img-shell.is-broken .img-fallback {
+        display: flex;
+      }
+
+      /* ==========================================================================
+         3. SOBRE NÓS
+         ========================================================================== */
+      .about-section {
+        background-color: var(--color-bg-white);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+        gap: 56px;
+        align-items: stretch;
+      }
+
+      .about-media {
+        border-radius: var(--radius-lg);
+        min-height: 420px;
+      }
+
+      .about-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .about-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .about-prose {
+        margin-top: 20px;
+        color: var(--color-text-muted);
+      }
+
+      .about-prose p {
+        margin: 0 0 16px;
+      }
+
+      .about-pillars {
+        margin-top: 24px;
+        border-top: 1px solid var(--color-border);
+      }
+
+      .about-pillar {
+        padding-block: 16px;
+        border-bottom: 1px solid var(--color-border);
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        align-items: baseline;
+      }
+
+      .about-pillar strong {
+        font-weight: 600;
+        color: var(--color-green-primary);
+        min-width: 190px;
+      }
+
+      .about-pillar span {
+        color: var(--color-text-muted);
+        font-size: 0.9375rem;
+      }
+
+      @media (max-width: 960px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .about-media {
+          aspect-ratio: 4 / 3;
+          min-height: 240px;
+        }
+        .about-pillar {
+          flex-direction: column;
+          gap: 4px;
+        }
+      }
+
+      /* ==========================================================================
+         4. SERVIÇOS (6 cards editoriais com foto, descrição e botão WhatsApp)
+         ========================================================================== */
+      .services-section {
+        background-color: var(--color-bg-beige);
+      }
+
+      .section-header-row {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 44px;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .service-card {
+        background-color: var(--color-bg-white);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 220ms var(--ease-out),
+          border-color 220ms var(--ease-out);
+      }
+
+      .service-card:hover {
+        transform: translateY(-3px);
+        border-color: var(--color-border-strong);
+      }
+
+      .service-card-media {
+        aspect-ratio: 4 / 3;
+        width: 100%;
+      }
+
+      .service-card-media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 350ms var(--ease-out);
+      }
+
+      .service-card:hover .service-card-media img {
+        transform: scale(1.03);
+      }
+
+      .service-card-media--crop-right img {
+        transform: scale(1.34);
+        transform-origin: 85% 48%;
+      }
+
+      .service-card:hover .service-card-media--crop-right img {
+        transform: scale(1.38);
+      }
+
+      .service-card-media--crop-left img {
+        transform: scale(1.34);
+        transform-origin: 18% 22%;
+      }
+
+      .service-card:hover .service-card-media--crop-left img {
+        transform: scale(1.38);
+      }
+
+      .service-card-body {
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .service-card-meta {
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--color-accent);
+        margin-bottom: 8px;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .service-card-title {
+        font-size: 1.3rem;
+        color: var(--color-green-primary);
+        margin-bottom: 10px;
+      }
+
+      .service-card-desc {
+        font-size: 0.9375rem;
+        color: var(--color-text-muted);
+        margin: 0 0 22px;
+        flex: 1;
+      }
+
+      .service-card-footer {
+        padding-top: 16px;
+        border-top: 1px solid var(--color-border);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      @media (max-width: 1024px) {
+        .services-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 680px) {
+        .section-header-row {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .services-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         5. DIFERENCIAIS (Banda verde-escuro com ritmo editorial)
+         ========================================================================== */
+      .differentials-section {
+        background-color: var(--color-green-primary);
+        color: var(--color-text-on-dark);
+      }
+
+      .diff-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+        gap: 56px;
+        align-items: start;
+      }
+
+      .diff-sticky {
+        position: sticky;
+        top: 106px;
+      }
+
+      .diff-list {
+        border-top: 1px solid var(--color-border-dark);
+      }
+
+      .diff-item {
+        padding-block: 24px;
+        border-bottom: 1px solid var(--color-border-dark);
+        display: grid;
+        grid-template-columns: 52px minmax(0, 1fr);
+        gap: 16px;
+        align-items: baseline;
+      }
+
+      .diff-num {
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        font-weight: 600;
+        color: #f0b189;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .diff-item h3 {
+        font-size: 1.25rem;
+        color: var(--color-text-on-dark);
+        margin-bottom: 6px;
+      }
+
+      .diff-item p {
+        margin: 0;
+        font-size: 0.9375rem;
+        color: var(--color-text-on-dark-muted);
+      }
+
+      @media (max-width: 960px) {
+        .diff-layout {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+        .diff-sticky {
+          position: static;
+        }
+      }
+
+      /* ==========================================================================
+         6. GALERIA / ESTRUTURA (Proporções variadas)
+         ========================================================================== */
+      .gallery-section {
+        background-color: var(--color-bg-white);
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        grid-auto-rows: 220px;
+        gap: 20px;
+      }
+
+      .gallery-card {
+        position: relative;
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        border: 1px solid var(--color-border);
+      }
+
+      .gallery-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 360ms var(--ease-out);
+      }
+
+      .gallery-card:hover img {
+        transform: scale(1.03);
+      }
+
+      .gallery-caption {
+        position: absolute;
+        inset: auto 0 0 0;
+        padding: 36px 20px 16px;
+        background: linear-gradient(
+          to top,
+          rgba(16, 38, 29, 0.85) 0%,
+          rgba(16, 38, 29, 0.35) 60%,
+          transparent 100%
+        );
+        color: #ffffff;
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+
+      .gallery-span-7 {
+        grid-column: span 7;
+        grid-row: span 2;
+      }
+
+      .gallery-span-5-tall {
+        grid-column: span 5;
+        grid-row: span 2;
+      }
+
+      .gallery-span-4 {
+        grid-column: span 4;
+        grid-row: span 1;
+      }
+
+      @media (max-width: 900px) {
+        .gallery-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-auto-rows: 220px;
+        }
+        .gallery-span-7,
+        .gallery-span-5-tall,
+        .gallery-span-4 {
+          grid-column: span 1;
+          grid-row: span 1;
+        }
+        .gallery-span-7 {
+          grid-column: span 2;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .gallery-grid {
+          grid-template-columns: 1fr;
+          grid-auto-rows: 240px;
+        }
+        .gallery-span-7 {
+          grid-column: span 1;
+        }
+      }
+
+      /* ==========================================================================
+         7. LOCALIZAÇÃO EM CURITIBA
+         ========================================================================== */
+      .location-section {
+        background-color: var(--color-bg-beige);
+      }
+
+      .location-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.2fr);
+        gap: 40px;
+        align-items: stretch;
+      }
+
+      .location-card {
+        background-color: var(--color-bg-white);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: 36px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 28px;
+      }
+
+      .location-details {
+        border-top: 1px solid var(--color-border);
+      }
+
+      .location-row {
+        padding-block: 16px;
+        border-bottom: 1px solid var(--color-border);
+      }
+
+      .location-label {
+        display: block;
+        font-size: 0.8125rem;
+        font-weight: 600;
+        color: var(--color-text-muted);
+        margin-bottom: 4px;
+      }
+
+      .location-value {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--color-green-primary);
+      }
+
+      .location-note {
+        display: block;
+        font-size: 0.8125rem;
+        color: var(--color-text-muted);
+        margin-top: 4px;
+      }
+
+      .map-frame {
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+        border: 1px solid var(--color-border);
+        background-color: var(--color-bg-beige-soft);
+        min-height: 380px;
+        position: relative;
+      }
+
+      .map-frame iframe {
+        width: 100%;
+        height: 100%;
+        min-height: 380px;
+        border: 0;
+        display: block;
+      }
+
+      @media (max-width: 960px) {
+        .location-grid {
+          grid-template-columns: 1fr;
+        }
+        .location-card {
+          padding: 24px;
+        }
+      }
+
+      /* ==========================================================================
+         8. AVALIAÇÕES (Conteúdo demonstrativo transparente, pronto para reais)
+         ========================================================================== */
+      .reviews-section {
+        background-color: var(--color-bg-white);
+      }
+
+      .reviews-notice {
+        font-size: 0.875rem;
+        color: var(--color-text-muted);
+        margin-top: 10px;
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+      }
+
+      .review-card {
+        background-color: var(--color-bg-beige);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .review-stars {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: var(--color-accent);
+      }
+
+      .review-stars svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .review-quote {
+        margin: 0;
+        font-size: 0.9625rem;
+        color: var(--color-text-main);
+      }
+
+      .review-author {
+        padding-top: 16px;
+        border-top: 1px solid var(--color-border);
+      }
+
+      .review-author strong {
+        display: block;
+        font-size: 0.9375rem;
+        color: var(--color-green-primary);
+      }
+
+      .review-author span {
+        font-size: 0.8125rem;
+        color: var(--color-text-muted);
+      }
+
+      @media (max-width: 900px) {
+        .reviews-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         9. CONTATO & CONVERSÃO
+         ========================================================================== */
+      .contact-section {
+        background-color: var(--color-bg-beige);
+      }
+
+      .contact-shell {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: 40px;
+        align-items: stretch;
+      }
+
+      .contact-pitch {
+        background-color: var(--color-green-primary);
+        color: var(--color-text-on-dark);
+        border-radius: var(--radius-lg);
+        padding: 44px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 32px;
+      }
+
+      .contact-info-list {
+        border-top: 1px solid var(--color-border-dark);
+      }
+
+      .contact-info-row {
+        padding-block: 14px;
+        border-bottom: 1px solid var(--color-border-dark);
+      }
+
+      .contact-info-row span {
+        display: block;
+        font-size: 0.8125rem;
+        color: var(--color-text-on-dark-muted);
+      }
+
+      .contact-info-row strong {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--color-text-on-dark);
+      }
+
+      .contact-form-card {
+        background-color: var(--color-bg-white);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: 40px;
+      }
+
+      .contact-form-title {
+        font-size: 1.5rem;
+        color: var(--color-green-primary);
+        margin-bottom: 6px;
+      }
+
+      .contact-form-sub {
+        font-size: 0.9375rem;
+        color: var(--color-text-muted);
+        margin: 0 0 24px;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .form-field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .form-field--full {
+        grid-column: 1 / -1;
+      }
+
+      .form-field label {
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--color-green-primary);
+      }
+
+      .form-field input,
+      .form-field select,
+      .form-field textarea {
+        width: 100%;
+        padding: 12px 14px;
+        border-radius: var(--radius-sm);
+        border: 1px solid var(--color-border-strong);
+        background-color: var(--color-bg-white);
+        color: var(--color-text-main);
+        font-size: 0.9375rem;
+        transition: border-color 160ms var(--ease-out);
+      }
+
+      .form-field input:focus,
+      .form-field select:focus,
+      .form-field textarea:focus {
+        border-color: var(--color-green-primary);
+        outline: none;
+        box-shadow: 0 0 0 3px var(--color-accent-soft);
+      }
+
+      .form-field input[aria-invalid="true"],
+      .form-field select[aria-invalid="true"],
+      .form-field textarea[aria-invalid="true"] {
+        border-color: var(--color-error);
+      }
+
+      .field-error {
+        font-size: 0.8125rem;
+        color: var(--color-error);
+        min-height: 18px;
+      }
+
+      .form-actions {
+        margin-top: 8px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .form-status {
+        margin-top: 18px;
+        padding: 18px 20px;
+        border-radius: var(--radius-md);
+        background-color: var(--color-bg-beige);
+        border: 1px solid var(--color-border-strong);
+      }
+
+      .form-status[hidden] {
+        display: none;
+      }
+
+      .form-status h4 {
+        margin: 0 0 6px;
+        font-family: var(--font-display);
+        font-size: 1.125rem;
+        color: var(--color-green-primary);
+      }
+
+      .form-status p {
+        margin: 0 0 14px;
+        font-size: 0.9375rem;
+        color: var(--color-text-muted);
+      }
+
+      @media (max-width: 960px) {
+        .contact-shell {
+          grid-template-columns: 1fr;
+        }
+        .contact-pitch,
+        .contact-form-card {
+          padding: 28px;
+        }
+      }
+
+      @media (max-width: 560px) {
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* ==========================================================================
+         10. FOOTER
+         ========================================================================== */
+      .site-footer {
+        background-color: var(--color-green-deep);
+        color: var(--color-text-on-dark);
+        padding-top: 64px;
+        padding-bottom: 32px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.3fr 1fr 1fr 1fr;
+        gap: 40px;
+        padding-bottom: 44px;
+        border-bottom: 1px solid var(--color-border-dark);
+      }
+
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #ffffff;
+        display: inline-block;
+        margin-bottom: 12px;
+      }
+
+      .footer-desc {
+        margin: 0;
+        font-size: 0.9375rem;
+        color: var(--color-text-on-dark-muted);
+        max-width: 34ch;
+      }
+
+      .footer-col h3 {
+        font-family: var(--font-sans);
+        font-size: 0.875rem;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 14px;
+      }
+
+      .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .footer-links a,
+      .footer-links li {
+        font-size: 0.9375rem;
+        color: var(--color-text-on-dark-muted);
+      }
+
+      .footer-links a:hover {
+        color: #ffffff;
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+
+      .footer-bottom {
+        padding-top: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 0.8125rem;
+        color: var(--color-text-on-dark-muted);
+      }
+
+      @media (max-width: 900px) {
+        .footer-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 560px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 28px;
+        }
+      }
+
+      /* Animação discreta de entrada */
+      .reveal {
+        opacity: 1;
+        transform: translateY(0);
+        transition:
+          opacity 450ms var(--ease-out),
+          transform 450ms var(--ease-out);
+      }
+
+      .js-ready .reveal {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+
+      .js-ready .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ========================================================================
+         HEADER FIXO
+         ======================================================================== -->
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand-wordmark">Paw &amp; Co.</a>
+
+        <nav class="header-nav" aria-label="Navegação principal">
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre nós</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#estrutura">Estrutura</a>
+          <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="#"
+            class="btn btn-primary btn-sm header-cta-desktop"
+            data-wa-message="Olá! Gostaria de agendar um horário para o meu pet."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>Agendar pelo WhatsApp</span>
+          </a>
+
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Abrir menu de navegação"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="17" x2="21" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <nav class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobile">
+      <a href="#inicio">Início</a>
+      <a href="#sobre">Sobre nós</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#estrutura">Estrutura</a>
+      <a href="#contato">Contato</a>
+      <a
+        href="#"
+        class="btn btn-primary"
+        data-wa-message="Olá! Gostaria de agendar um horário para o meu pet."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Agendar pelo WhatsApp
+      </a>
+    </nav>
+
+    <main>
+      <!-- ======================================================================
+           HERO SECTION
+           ====================================================================== -->
+      <section class="hero" id="inicio">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <span class="kicker">Curitiba, Paraná · Estética &amp; Cuidado Animal</span>
+              <h1 class="hero-title">Seu pet merece cuidado, carinho e atenção em cada detalhe.</h1>
+              <p class="hero-subtitle">
+                Tudo o que seu melhor amigo precisa em um só lugar. Atendimento dedicado para cuidar de quem faz parte da sua família.
+              </p>
+              <div class="hero-ctas">
+                <a
+                  href="#"
+                  class="btn btn-primary btn-lg"
+                  data-wa-message="Olá! Gostaria de agendar um horário para o meu pet."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                  </svg>
+                  <span>Agende um horário</span>
+                </a>
+                <a href="#servicos" class="btn btn-secondary btn-lg">Conheça nossos serviços</a>
+              </div>
+            </div>
+
+            <div class="hero-media img-shell">
+              <img
+                src="/src/assets/images/hero_pet_curitiba_1796947730445.jpg"
+                alt="Golden Retriever bem cuidado sentado em banco de madeira dentro de pet shop acolhedor com paredes verde-escuro"
+                width="1408"
+                height="792"
+                fetchpriority="high"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true">
+                <span>Paw &amp; Co. Curitiba — Estúdio de Cuidado Animal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-strip" aria-label="Pilares do atendimento">
+            <div class="hero-strip-item">
+              <strong>Atendimento com hora marcada</strong>
+              Menos espera e rotina tranquila para cães e gatos.
+            </div>
+            <div class="hero-strip-item">
+              <strong>Fórmulas suaves e seguras</strong>
+              Cosmética veterinária pensada para pele e pelagem sensíveis.
+            </div>
+            <div class="hero-strip-item">
+              <strong>Ambiente higienizado</strong>
+              Bancadas, banheiras e instrumentos esterilizados a cada turno.
+            </div>
+            <div class="hero-strip-item">
+              <strong>Comunicação transparente</strong>
+              Contato direto pelo WhatsApp antes, durante e após o cuidado.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SOBRE NÓS
+           ====================================================================== -->
+      <section class="about-section section-pad" id="sobre">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media img-shell reveal">
+              <img
+                src="/src/assets/images/about_pet_studio_1796947732227.jpg"
+                alt="Profissional de estética animal escovando cuidadosamente um cão tranquilo em mesa acolchoada"
+                width="1200"
+                height="900"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true">
+                <span>Cuidado gentil e acompanhamento próximo</span>
+              </div>
+            </div>
+
+            <div class="about-content reveal">
+              <span class="kicker">Sobre nós · Curitiba, PR</span>
+              <h2 class="section-title">Cuidado responsável que respeita o ritmo de cada animal.</h2>
+
+              <div class="about-prose">
+                <p>
+                  Acreditamos que o momento de cuidar do seu pet deve ser leve, seguro e livre de pressa. Nossa equipe trabalha com manejo gentil, observando sinais de conforto e adaptando cada etapa à personalidade, idade e necessidade de cada cão ou gato.
+                </p>
+                <p>
+                  Da recepção climatizada à escolha de toalhas individuais e cosméticos de alta tolerância dermatológica, cada detalhe da rotina foi desenhado para transmitir tranquilidade a quem deixa um membro da família aos nossos cuidados.
+                </p>
+              </div>
+
+              <div class="about-pillars">
+                <div class="about-pillar">
+                  <strong>Bem-estar em primeiro lugar</strong>
+                  <span>Manejo paciente, sem gaiolas apertadas e com pausas quando necessário.</span>
+                </div>
+                <div class="about-pillar">
+                  <strong>Equipe dedicada</strong>
+                  <span>Profissionais preparados para lidar com filhotes, adultos e pets idosos.</span>
+                </div>
+                <div class="about-pillar">
+                  <strong>Curadoria criteriosa</strong>
+                  <span>Produtos de higiene, acessórios e alimentos escolhidos pela procedência.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           SERVIÇOS
+           ====================================================================== -->
+      <section class="services-section section-pad" id="servicos">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="kicker">Nossos serviços</span>
+              <h2 class="section-title">Rotina completa de estética, higiene e bem-estar.</h2>
+              <p class="section-lead">
+                Escolha o atendimento ideal para a pelagem, o porte e o momento do seu companheiro. Nossa equipe orienta você pelo WhatsApp.
+              </p>
+            </div>
+            <a
+              href="#"
+              class="btn btn-secondary"
+              data-wa-message="Olá! Gostaria de tirar dúvidas sobre os serviços disponíveis para o meu pet."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Tirar dúvidas no WhatsApp
+            </a>
+          </div>
+
+          <div class="services-grid">
+            <!-- Serviço 1 -->
+            <article class="service-card reveal">
+              <div class="service-card-media img-shell">
+                <img
+                  src="/src/assets/images/service_bath_foam_1796947732083.jpg"
+                  alt="Cão recebendo banho morno com espuma botânica suave em banheira cerâmica"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Banho e tosa</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">01 · Estética completa</span>
+                <h3 class="service-card-title">Banho e tosa</h3>
+                <p class="service-card-desc">
+                  Banho com água em temperatura confortável, produtos suaves, secagem controlada e tosa personalizada na máquina ou tesoura conforme o padrão da raça.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Gostaria de agendar Banho e tosa para o meu pet."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Agendar banho e tosa
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Serviço 2 -->
+            <article class="service-card reveal">
+              <div class="service-card-media img-shell">
+                <img
+                  src="/src/assets/images/service_hygiene_trim_1796947731323.jpg"
+                  alt="Tesoura arredondada realizando acabamento delicado da pelagem de um cão pequeno"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Tosa higiênica</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">02 · Manutenção</span>
+                <h3 class="service-card-title">Tosa higiênica</h3>
+                <p class="service-card-desc">
+                  Aparagem cuidadosa das patas, coxins, região íntima e contorno dos olhos, mantendo a limpeza diária e o conforto ao caminhar dentro de casa.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Gostaria de saber sobre Tosa higiênica para o meu pet."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Consultar horário
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Serviço 3 -->
+            <article class="service-card reveal">
+              <div class="service-card-media img-shell">
+                <img
+                  src="/src/assets/images/about_pet_studio_1796947732227.jpg"
+                  alt="Especialista realizando escovação e inspeção de pelagem e ouvidos com calma"
+                  style="object-position: left center"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Higiene e cuidados</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">03 · Saúde da pele</span>
+                <h3 class="service-card-title">Higiene e cuidados</h3>
+                <p class="service-card-desc">
+                  Corte de unhas, limpeza auricular delicada, desembolo gentil, hidratação de pelos ressecados e escovação para reduzir a queda em casa.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Tenho interesse nos serviços de Higiene e cuidados."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Falar com a equipe
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Serviço 4 -->
+            <article class="service-card reveal">
+              <div class="service-card-media service-card-media--crop-right img-shell">
+                <img
+                  src="/src/assets/images/service_boutique_food_1796947734098.jpg"
+                  alt="Prateleira de madeira com guias trançadas, comedouros de cerâmica e shampoos botânicos"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Produtos e acessórios</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">04 · Boutique</span>
+                <h3 class="service-card-title">Produtos e acessórios</h3>
+                <p class="service-card-desc">
+                  Guias ergonômicas, peitorais confortáveis, camas laváveis, brinquedos de enriquecimento ambiental e itens selecionados para passeios em Curitiba.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Gostaria de consultar produtos e acessórios disponíveis na loja."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Consultar estoque
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Serviço 5 -->
+            <article class="service-card reveal">
+              <div class="service-card-media service-card-media--crop-left img-shell">
+                <img
+                  src="/src/assets/images/service_boutique_food_1796947734098.jpg"
+                  alt="Embalagens de alimentação natural e rações selecionadas para cães e gatos"
+                  width="1200"
+                  height="900"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Alimentação para cães e gatos</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">05 · Nutrição</span>
+                <h3 class="service-card-title">Alimentação para cães e gatos</h3>
+                <p class="service-card-desc">
+                  Rações super premium, opções naturais, petiscos funcionais e alimentos úmidos para diferentes fases da vida, portes e sensibilidades alimentares.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Gostaria de verificar opções de alimentação para cães e gatos."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Pedir recomendação
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Serviço 6 -->
+            <article class="service-card reveal">
+              <div class="service-card-media img-shell">
+                <img
+                  src="/src/assets/images/gallery_feline_portrait_1796947733256.jpg"
+                  alt="Gato relaxando em almofada de linho em espaço tranquilo de atendimento individual"
+                  width="900"
+                  height="1200"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+                <div class="img-fallback" aria-hidden="true"><span>Atendimento personalizado</span></div>
+              </div>
+              <div class="service-card-body">
+                <span class="service-card-meta">06 · Sob medida</span>
+                <h3 class="service-card-title">Atendimento personalizado</h3>
+                <p class="service-card-desc">
+                  Horários reservados para felinos, filhotes em adaptação ou cães mais sensíveis a barulho, garantindo um atendimento silencioso e exclusivo.
+                </p>
+                <div class="service-card-footer">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-sm"
+                    data-wa-message="Olá! Gostaria de agendar um Atendimento personalizado para o meu pet."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Solicitar horário especial
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           DIFERENCIAIS
+           ====================================================================== -->
+      <section class="differentials-section section-pad" id="diferenciais">
+        <div class="container">
+          <div class="diff-layout">
+            <div class="diff-sticky reveal">
+              <span class="kicker kicker--light">Por que escolher a nossa casa</span>
+              <h2 class="section-title section-title--light">Padrão de cuidado pensado para gerar tranquilidade real.</h2>
+              <p class="section-lead section-lead--light">
+                Cada detalhe da nossa operação existe para que o seu pet volte para casa limpo, cheiroso, relaxado e feliz — e para que você acompanhe tudo com confiança.
+              </p>
+            </div>
+
+            <div class="diff-list">
+              <div class="diff-item reveal">
+                <span class="diff-num">01</span>
+                <div>
+                  <h3>Atendimento atencioso</h3>
+                  <p>
+                    Escutamos as preferências do tutor sobre cortes, alergias, comportamento e rotina antes de iniciar qualquer procedimento.
+                  </p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal">
+                <span class="diff-num">02</span>
+                <div>
+                  <h3>Ambiente acolhedor</h3>
+                  <p>
+                    Espaço iluminado, climatizado para o clima de Curitiba, com baixa circulação e acústica controlada para reduzir estímulos estressantes.
+                  </p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal">
+                <span class="diff-num">03</span>
+                <div>
+                  <h3>Cuidado individualizado</h3>
+                  <p>
+                    Acompanhamento um-a-um durante o banho e a secagem, respeitando o tempo de adaptação de gatos, filhotes e cães idosos.
+                  </p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal">
+                <span class="diff-num">04</span>
+                <div>
+                  <h3>Produtos selecionados</h3>
+                  <p>
+                    Trabalhamos apenas com linhas confiáveis de higiene, nutrição e acessórios, priorizando fórmulas suaves e ingredientes seguros.
+                  </p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal">
+                <span class="diff-num">05</span>
+                <div>
+                  <h3>Compromisso com o bem-estar dos animais</h3>
+                  <p>
+                    Nenhuma estética vem antes do conforto físico e emocional do animal. Se o pet precisa de pausa, nós paramos e acolhemos.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           GALERIA / ESTRUTURA
+           ====================================================================== -->
+      <section class="gallery-section section-pad" id="estrutura">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="kicker">Estrutura e galeria</span>
+              <h2 class="section-title">Espaços desenhados para o conforto de cães, gatos e tutores.</h2>
+              <p class="section-lead">
+                Conheça o ambiente preparado para receber seu companheiro com higiene, luminosidade natural e organização impecável.
+              </p>
+            </div>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-card gallery-span-7 img-shell reveal" style="margin: 0">
+              <img
+                src="/src/assets/images/hero_pet_curitiba_1796947730445.jpg"
+                alt="Recepção acolhedora do pet shop com banco de madeira clara e cão feliz"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true"><span>Recepção acolhedora</span></div>
+              <figcaption class="gallery-caption">Recepção tranquila e iluminada para receber cada tutor</figcaption>
+            </figure>
+
+            <figure class="gallery-card gallery-span-5-tall img-shell reveal" style="margin: 0">
+              <img
+                src="/src/assets/images/gallery_feline_portrait_1796947733256.jpg"
+                alt="Gato confortável em espaço silencioso dedicado ao bem-estar felino"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true"><span>Espaço silencioso para felinos</span></div>
+              <figcaption class="gallery-caption">Área serena e reservada para atendimento de gatos</figcaption>
+            </figure>
+
+            <figure class="gallery-card gallery-span-4 img-shell reveal" style="margin: 0">
+              <img
+                src="/src/assets/images/service_bath_foam_1796947732083.jpg"
+                alt="Área de banho com banheira cerâmica e cosméticos botânicos"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true"><span>Área de banho e spa</span></div>
+              <figcaption class="gallery-caption">Banho em temperatura controlada e água filtrada</figcaption>
+            </figure>
+
+            <figure class="gallery-card gallery-span-4 img-shell reveal" style="margin: 0">
+              <img
+                src="/src/assets/images/service_hygiene_trim_1796947731323.jpg"
+                alt="Bancada de tosa organizada com tesouras e escovas de madeira"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true"><span>Bancada de tosa e acabamento</span></div>
+              <figcaption class="gallery-caption">Acabamento delicado com instrumentos higienizados</figcaption>
+            </figure>
+
+            <figure class="gallery-card gallery-span-4 img-shell reveal" style="margin: 0">
+              <img
+                src="/src/assets/images/service_boutique_food_1796947734098.jpg"
+                alt="Estante organizada com rações, acessórios e itens de cuidado diário"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <div class="img-fallback" aria-hidden="true"><span>Boutique e nutrição</span></div>
+              <figcaption class="gallery-caption">Curadoria de alimentação, guias e acessórios</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           LOCALIZAÇÃO EM CURITIBA
+           ====================================================================== -->
+      <section class="location-section section-pad" id="localizacao">
+        <div class="container">
+          <div class="location-grid">
+            <div class="location-card reveal">
+              <div>
+                <span class="kicker">Localização · Curitiba, Paraná</span>
+                <h2 class="section-title">Fácil acesso para você e seu pet em Curitiba.</h2>
+                <p class="section-lead" style="font-size: 1rem">
+                  Espaço preparado para integrar a localização exata do estabelecimento, com referência de bairro e acesso prático pelo mapa.
+                </p>
+
+                <div class="location-details" style="margin-top: 24px">
+                  <div class="location-row">
+                    <span class="location-label">Endereço (campo editável)</span>
+                    <span class="location-value" data-config="address">Rua Exemplo, 000 · Bairro Demonstrativo, Curitiba - PR</span>
+                    <span class="location-note">Substitua pelo endereço oficial do estabelecimento antes da publicação.</span>
+                  </div>
+                  <div class="location-row">
+                    <span class="location-label">Horário de funcionamento (campo editável)</span>
+                    <span class="location-value" data-config="hours">Segunda a Sábado · 08h30 às 18h30</span>
+                  </div>
+                  <div class="location-row" style="border-bottom: 0; padding-bottom: 0">
+                    <span class="location-label">Estacionamento / Referência</span>
+                    <span class="location-value" data-config="reference">Curitiba, Paraná · Acesso facilitado para embarque e desembarque</span>
+                  </div>
+                </div>
+              </div>
+
+              <div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Curitiba+PR"
+                  class="btn btn-dark"
+                  id="mapsDirectionsBtn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Como chegar</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="map-frame reveal">
+              <iframe
+                title="Mapa ilustrativo de Curitiba, Paraná"
+                src="https://www.google.com/maps?q=Curitiba,+PR,+Brasil&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           AVALIAÇÕES (Modelo transparente para avaliações reais futuras)
+           ====================================================================== -->
+      <section class="reviews-section section-pad" id="avaliacoes">
+        <div class="container">
+          <div class="section-header-row">
+            <div>
+              <span class="kicker">Avaliações de clientes</span>
+              <h2 class="section-title">Espaço reservado para depoimentos reais de tutores.</h2>
+              <p class="reviews-notice">
+                Os cartões abaixo são modelos demonstrativos identificando a estrutura visual da seção até a inclusão das avaliações autênticas dos clientes.
+              </p>
+            </div>
+          </div>
+
+          <div class="reviews-grid">
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="Espaço preparado para avaliação com 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="review-quote" style="margin-top: 16px">
+                  “[Espaço reservado para depoimento real de cliente sobre a experiência no banho e tosa, cuidado com a pelagem e recepção.]”
+                </p>
+              </div>
+              <div class="review-author">
+                <strong>Nome do(a) tutor(a) · Demonstrativo</strong>
+                <span>Avaliação a ser preenchida após validação</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="Espaço preparado para avaliação com 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="review-quote" style="margin-top: 16px">
+                  “[Espaço reservado para relato verdadeiro sobre atendimento personalizado, tranquilidade do pet e pontualidade no agendamento.]”
+                </p>
+              </div>
+              <div class="review-author">
+                <strong>Nome do(a) tutor(a) · Demonstrativo</strong>
+                <span>Avaliação real do Google ou WhatsApp</span>
+              </div>
+            </article>
+
+            <article class="review-card reveal">
+              <div>
+                <div class="review-stars" aria-label="Espaço preparado para avaliação com 5 estrelas">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="review-quote" style="margin-top: 16px">
+                  “[Espaço reservado para depoimento autêntico de clientes de Curitiba que utilizam nossos serviços e produtos.]”
+                </p>
+              </div>
+              <div class="review-author">
+                <strong>Nome do(a) tutor(a) · Demonstrativo</strong>
+                <span>Conteúdo ilustrativo editável</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================================================================
+           CONTATO & CONVERSÃO
+           ====================================================================== -->
+      <section class="contact-section section-pad" id="contato">
+        <div class="container">
+          <div class="contact-shell">
+            <div class="contact-pitch reveal">
+              <div>
+                <span class="kicker kicker--light">Agendamento direto</span>
+                <h2 class="section-title section-title--light">Seu melhor amigo merece esse cuidado.</h2>
+                <p class="section-lead section-lead--light">
+                  Fale diretamente com nossa equipe pelo WhatsApp para verificar horários disponíveis, valores por porte e orientações para o primeiro atendimento.
+                </p>
+
+                <div style="margin-top: 28px">
+                  <a
+                    href="#"
+                    class="btn btn-primary btn-lg"
+                    style="width: 100%"
+                    data-wa-message="Olá! Gostaria de agendar um atendimento para o meu pet."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
+                    <span>Agendar pelo WhatsApp</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-info-list">
+                <div class="contact-info-row">
+                  <span>Telefone / WhatsApp (campo editável)</span>
+                  <strong data-config="phoneDisplay">(41) 99999-0000 · Demonstrativo</strong>
+                </div>
+                <div class="contact-info-row">
+                  <span>Endereço (campo editável)</span>
+                  <strong data-config="address">Rua Exemplo, 000 · Bairro Demonstrativo, Curitiba - PR</strong>
+                </div>
+                <div class="contact-info-row" style="border-bottom: 0; padding-bottom: 0">
+                  <span>Horário de atendimento (campo editável)</span>
+                  <strong data-config="hours">Segunda a Sábado · 08h30 às 18h30</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-card reveal">
+              <h3 class="contact-form-title">Envie os dados para pré-agendamento</h3>
+              <p class="contact-form-sub">
+                Preencha os campos abaixo para preparar sua mensagem e continuar o atendimento diretamente no WhatsApp.
+              </p>
+
+              <form id="contactForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-field">
+                    <label for="tutorName">Seu nome</label>
+                    <input
+                      type="text"
+                      id="tutorName"
+                      name="tutorName"
+                      placeholder="Ex.: Ana Paula"
+                      autocomplete="name"
+                      required
+                    />
+                    <span class="field-error" id="tutorNameError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="tutorPhone">WhatsApp para retorno</label>
+                    <input
+                      type="tel"
+                      id="tutorPhone"
+                      name="tutorPhone"
+                      placeholder="(41) 99999-0000"
+                      autocomplete="tel"
+                      required
+                    />
+                    <span class="field-error" id="tutorPhoneError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="petInfo">Nome e porte do pet</label>
+                    <input
+                      type="text"
+                      id="petInfo"
+                      name="petInfo"
+                      placeholder="Ex.: Thor, Golden porte grande"
+                      required
+                    />
+                    <span class="field-error" id="petInfoError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="serviceType">Serviço desejado</label>
+                    <select id="serviceType" name="serviceType" required>
+                      <option value="">Selecione um serviço</option>
+                      <option value="Banho e tosa">Banho e tosa</option>
+                      <option value="Tosa higiênica">Tosa higiênica</option>
+                      <option value="Higiene e cuidados">Higiene e cuidados</option>
+                      <option value="Produtos e acessórios">Produtos e acessórios</option>
+                      <option value="Alimentação para cães e gatos">Alimentação para cães e gatos</option>
+                      <option value="Atendimento personalizado">Atendimento personalizado</option>
+                    </select>
+                    <span class="field-error" id="serviceTypeError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-field form-field--full">
+                    <label for="petNotes">Observações ou preferência de horário</label>
+                    <textarea
+                      id="petNotes"
+                      name="petNotes"
+                      rows="3"
+                      placeholder="Conte se seu pet tem alguma sensibilidade, preferência de dia ou dúvida."
+                    ></textarea>
+                    <span class="field-error" id="petNotesError" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn-dark btn-lg">Preparar solicitação de agendamento</button>
+                </div>
+              </form>
+
+              <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden>
+                <h4>Solicitação pronta para envio</h4>
+                <p id="formStatusSummary"></p>
+                <a
+                  href="#"
+                  id="formWhatsappLink"
+                  class="btn btn-primary btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Enviar mensagem agora no WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================================================
+         FOOTER
+         ======================================================================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#inicio" class="footer-brand">Paw &amp; Co.</a>
+            <p class="footer-desc">
+              Cuidado estético, higiene, nutrição e acolhimento para cães e gatos em Curitiba, Paraná. Layout demonstrativo pronto para personalização comercial.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Navegação</h3>
+            <ul class="footer-links">
+              <li><a href="#inicio">Início</a></li>
+              <li><a href="#sobre">Sobre nós</a></li>
+              <li><a href="#servicos">Serviços</a></li>
+              <li><a href="#estrutura">Estrutura</a></li>
+              <li><a href="#contato">Contato</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Atendimento</h3>
+            <ul class="footer-links">
+              <li data-config="phoneDisplay">(41) 99999-0000 · Demonstrativo</li>
+              <li data-config="address">Rua Exemplo, 000 · Curitiba - PR</li>
+              <li data-config="hours">Segunda a Sábado · 08h30 às 18h30</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Canais</h3>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="#"
+                  data-wa-message="Olá! Vim pelo site e gostaria de mais informações."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+              </li>
+              <li><a href="#localizacao">Como chegar</a></li>
+              <li><a href="#avaliacoes">Avaliações</a></li>
+              <li><a href="#contato">Instagram (link editável)</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="currentYear">2026</span> Paw &amp; Co. Curitiba. Todos os direitos reservados.</span>
+          <span>Modelo institucional demonstrativo — dados de contato e endereço editáveis.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========================================================================
+         JAVASCRIPT PURO — CONFIGURAÇÃO CENTRAL, WHATSAPP, VALIDAÇÃO E INTERAÇÕES
+         ======================================================================== -->
+    <script>
+      (function () {
+        "use strict";
+
+        /* ----------------------------------------------------------------------
+           1. CONFIGURAÇÃO EDITÁVEL DO ESTABELECIMENTO
+           Altere os valores abaixo para personalizar o site com os dados reais.
+           ---------------------------------------------------------------------- */
+        const SITE_CONFIG = {
+          brandName: "Paw & Co.",
+          whatsappNumber: "5541999990000", // Somente dígitos: DDI + DDD + Número
+          phoneDisplay: "(41) 99999-0000 · Demonstrativo",
+          address: "Rua Exemplo, 000 · Bairro Demonstrativo, Curitiba - PR",
+          hours: "Segunda a Sábado · 08h30 às 18h30",
+          reference: "Curitiba, Paraná · Acesso facilitado para embarque e desembarque",
+          mapsQuery: "Curitiba, PR, Brasil"
+        };
+
+        /* ----------------------------------------------------------------------
+           2. FUNÇÕES PURAS AUXILIARES (WhatsApp & Validação)
+           ---------------------------------------------------------------------- */
+        function sanitizeDigits(value) {
+          return String(value || "").replace(/\D/g, "");
+        }
+
+        function buildWhatsappUrl(phoneNumber, message) {
+          const digits = sanitizeDigits(phoneNumber);
+          const text = encodeURIComponent(String(message || "").trim());
+          return "https://wa.me/" + digits + (text ? "?text=" + text : "");
+        }
+
+        function buildLeadWhatsappMessage(data) {
+          const parts = [
+            "Olá! Gostaria de solicitar um agendamento pelo site.",
+            "Tutor(a): " + data.tutorName.trim(),
+            "Telefone: " + data.tutorPhone.trim(),
+            "Pet: " + data.petInfo.trim(),
+            "Serviço: " + data.serviceType.trim()
+          ];
+          if (data.petNotes && data.petNotes.trim()) {
+            parts.push("Observações: " + data.petNotes.trim());
+          }
+          return parts.join("\n");
+        }
+
+        function validateContactPayload(data) {
+          const errors = {};
+          if (!data.tutorName || data.tutorName.trim().length < 2) {
+            errors.tutorName = "Informe seu nome completo ou primeiro nome.";
+          }
+          const phoneDigits = sanitizeDigits(data.tutorPhone);
+          if (phoneDigits.length < 10 || phoneDigits.length > 13) {
+            errors.tutorPhone = "Informe um número de WhatsApp válido com DDD.";
+          }
+          if (!data.petInfo || data.petInfo.trim().length < 2) {
+            errors.petInfo = "Informe o nome e o porte do seu pet.";
+          }
+          if (!data.serviceType || !data.serviceType.trim()) {
+            errors.serviceType = "Selecione o serviço desejado.";
+          }
+          return {
+            valid: Object.keys(errors).length === 0,
+            errors: errors
+          };
+        }
+
+        /* ----------------------------------------------------------------------
+           3. APLICAR CONFIGURAÇÕES NO DOM
+           ---------------------------------------------------------------------- */
+        document.documentElement.classList.add("js-ready");
+
+        document.querySelectorAll("[data-config]").forEach(function (el) {
+          const key = el.getAttribute("data-config");
+          if (key && SITE_CONFIG[key]) {
+            el.textContent = SITE_CONFIG[key];
+          }
+        });
+
+        document.querySelectorAll("[data-wa-message]").forEach(function (link) {
+          const msg = link.getAttribute("data-wa-message") || "";
+          link.setAttribute("href", buildWhatsappUrl(SITE_CONFIG.whatsappNumber, msg));
+        });
+
+        const mapsBtn = document.getElementById("mapsDirectionsBtn");
+        if (mapsBtn) {
+          mapsBtn.setAttribute(
+            "href",
+            "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(SITE_CONFIG.mapsQuery)
+          );
+        }
+
+        const yearEl = document.getElementById("currentYear");
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        /* ----------------------------------------------------------------------
+           4. PROTEÇÃO ANTI-IMAGEM QUEBRADA
+           ---------------------------------------------------------------------- */
+        document.querySelectorAll(".img-shell img").forEach(function (img) {
+          function markBroken() {
+            if (img.parentElement) {
+              img.parentElement.classList.add("is-broken");
+            }
+          }
+          img.addEventListener("error", markBroken);
+          if (img.complete && img.naturalWidth === 0) {
+            markBroken();
+          }
+        });
+
+        /* ----------------------------------------------------------------------
+           5. HEADER SCROLL & MENU MOBILE
+           ---------------------------------------------------------------------- */
+        const header = document.getElementById("siteHeader");
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileDrawer = document.getElementById("mobileDrawer");
+
+        function updateHeaderScroll() {
+          if (!header) return;
+          if (window.scrollY > 12) {
+            header.classList.add("is-scrolled");
+          } else {
+            header.classList.remove("is-scrolled");
+          }
+        }
+
+        window.addEventListener("scroll", updateHeaderScroll, { passive: true });
+        updateHeaderScroll();
+
+        function setMobileMenuOpen(open) {
+          if (!menuToggle || !mobileDrawer) return;
+          menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+          menuToggle.setAttribute(
+            "aria-label",
+            open ? "Fechar menu de navegação" : "Abrir menu de navegação"
+          );
+          mobileDrawer.classList.toggle("is-open", open);
+        }
+
+        if (menuToggle && mobileDrawer) {
+          menuToggle.addEventListener("click", function () {
+            const isOpen = mobileDrawer.classList.contains("is-open");
+            setMobileMenuOpen(!isOpen);
+          });
+
+          mobileDrawer.querySelectorAll("a").forEach(function (anchor) {
+            anchor.addEventListener("click", function () {
+              setMobileMenuOpen(false);
+            });
+          });
+
+          document.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && mobileDrawer.classList.contains("is-open")) {
+              setMobileMenuOpen(false);
+              menuToggle.focus();
+            }
+          });
+        }
+
+        /* ----------------------------------------------------------------------
+           6. ANIMAÇÕES SUAVES NA ROLAGEM
+           ---------------------------------------------------------------------- */
+        const revealEls = document.querySelectorAll(".reveal");
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add("is-visible");
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: "0px 0px -32px 0px" }
+          );
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          revealEls.forEach(function (el) {
+            el.classList.add("is-visible");
+          });
+        }
+
+        /* ----------------------------------------------------------------------
+           7. FORMULÁRIO DE CONTATO COM VALIDAÇÃO E CONVERSÃO WHATSAPP
+           ---------------------------------------------------------------------- */
+        const contactForm = document.getElementById("contactForm");
+        const formStatus = document.getElementById("formStatus");
+        const formStatusSummary = document.getElementById("formStatusSummary");
+        const formWhatsappLink = document.getElementById("formWhatsappLink");
+
+        if (contactForm) {
+          const fields = ["tutorName", "tutorPhone", "petInfo", "serviceType"];
+
+          function clearFieldError(name) {
+            const input = document.getElementById(name);
+            const errorEl = document.getElementById(name + "Error");
+            if (input) input.removeAttribute("aria-invalid");
+            if (errorEl) errorEl.textContent = "";
+          }
+
+          fields.forEach(function (name) {
+            const input = document.getElementById(name);
+            if (input) {
+              input.addEventListener("input", function () {
+                clearFieldError(name);
+              });
+              input.addEventListener("change", function () {
+                clearFieldError(name);
+              });
+            }
+          });
+
+          contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const payload = {
+              tutorName: (document.getElementById("tutorName") || {}).value || "",
+              tutorPhone: (document.getElementById("tutorPhone") || {}).value || "",
+              petInfo: (document.getElementById("petInfo") || {}).value || "",
+              serviceType: (document.getElementById("serviceType") || {}).value || "",
+              petNotes: (document.getElementById("petNotes") || {}).value || ""
+            };
+
+            const validation = validateContactPayload(payload);
+            fields.forEach(clearFieldError);
+
+            if (!validation.valid) {
+              Object.keys(validation.errors).forEach(function (field) {
+                const input = document.getElementById(field);
+                const errorEl = document.getElementById(field + "Error");
+                if (input) input.setAttribute("aria-invalid", "true");
+                if (errorEl) errorEl.textContent = validation.errors[field];
+              });
+
+              const firstInvalid = fields.find(function (f) {
+                return Boolean(validation.errors[f]);
+              });
+              if (firstInvalid) {
+                const el = document.getElementById(firstInvalid);
+                if (el) el.focus();
+              }
+              return;
+            }
+
+            const message = buildLeadWhatsappMessage(payload);
+            const waUrl = buildWhatsappUrl(SITE_CONFIG.whatsappNumber, message);
+
+            if (formStatus && formStatusSummary && formWhatsappLink) {
+              formStatusSummary.textContent =
+                "Tudo pronto, " +
+                payload.tutorName.trim() +
+                ". Sua solicitação para " +
+                payload.serviceType +
+                " (" +
+                payload.petInfo.trim() +
+                ") foi preparada. Clique abaixo para enviar pelo WhatsApp.";
+              formWhatsappLink.setAttribute("href", waUrl);
+              formStatus.hidden = false;
+            }
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
